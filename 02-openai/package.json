@@ -1,0 +1,8 @@
+{
+  "name": "api-openai",
+  "version": "1.0.0",
+  "description": "Chat completions with OpenAI (GPT-4o-mini)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "dotenv": "^16.3.0" }
+}
